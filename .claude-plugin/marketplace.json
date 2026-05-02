@@ -1,0 +1,28 @@
+{
+  "name": "productocracy-os-marketplace",
+  "owner": {
+    "name": "Ernest Boakye Danquah"
+  },
+  "metadata": {
+    "description": "Local marketplace metadata for Productocracy OS",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "productocracy-os",
+      "description": "Build validated, defensible product systems through a durable product lifecycle",
+      "author": {
+        "name": "Ernest Boakye Danquah"
+      },
+      "tags": [
+        "product-strategy",
+        "product-discovery",
+        "product-validation",
+        "product-operations",
+        "venture-design",
+        "knowledge-management"
+      ],
+      "source": "./"
+    }
+  ]
+}
