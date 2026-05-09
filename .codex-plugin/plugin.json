@@ -1,0 +1,36 @@
+{
+  "name": "productocracy-os",
+  "version": "0.2.0",
+  "description": "A durable product-building operating system for strategy, discovery, validation, design, review, optimization, product pulse, compounding learning, moats, and scalable AI-native ventures.",
+  "author": {
+    "name": "Ernest Boakye Danquah"
+  },
+  "keywords": [
+    "product-strategy",
+    "product-discovery",
+    "product-validation",
+    "product-operations",
+    "product-memory",
+    "venture-design",
+    "moats",
+    "ai-native-products"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Productocracy OS",
+    "shortDescription": "Build validated, defensible product systems",
+    "longDescription": "Productocracy OS guides product work through strategy, discovery, evidence-based evaluation, validation, product and business design, independent review, launch, product pulse, optimization, and captured learning that compounds into future product decisions.",
+    "developerName": "Ernest Boakye Danquah",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Discover and pressure-test a product opportunity",
+      "Create a product strategy and validation plan",
+      "Review this product and engineer its value skew and moats"
+    ]
+  }
+}
