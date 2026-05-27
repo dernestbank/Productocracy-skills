@@ -1,0 +1,4 @@
+interface:
+  display_name: "Productocracy OS"
+  short_description: "Build validated product systems that compound"
+  default_prompt: "Use $productocracy-os to continue the durable product lifecycle for this idea: read existing strategy and opportunity state, identify the next decision gate, and turn the evidence into a differentiated, defensible product system."

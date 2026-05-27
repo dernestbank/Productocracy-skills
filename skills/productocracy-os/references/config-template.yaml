@@ -1,0 +1,38 @@
+# Productocracy OS project-local preferences.
+# Copy to .productocracy/config.local.yaml and uncomment only what you need.
+# Keep config.local.yaml gitignored; commit this example as config.local.example.yaml.
+
+# default_depth: standard          # quick | standard | deep
+# default_mode: interactive        # interactive | headless
+# default_output: md               # md | json
+# artifact_root: docs/productocracy
+# strategy_file: PRODUCT_STRATEGY.md
+# concepts_file: PRODUCT_CONCEPTS.md
+
+# Research policy
+# research_mode: when-material      # provided-only | when-material | always-current
+# evidence_confidence_gate: 0.55
+# require_behavior_or_payment_before_build: true
+
+# Scoring
+# score_confidence_adjusted: true
+# score_weights_file: skills/productocracy-os/references/scoring-rubrics.md
+
+# Product pulse
+# pulse_default_lookback: 30d
+# pulse_product_name: ""
+# pulse_primary_metric: ""
+# pulse_value_metric: ""
+# pulse_retention_metric: ""
+# pulse_revenue_metric: ""
+# pulse_quality_metric: ""
+
+# Experimentation
+# experiment_max_active: 3
+# experiment_default_budget_usd: 100
+# experiment_require_decision_rule: true
+
+# Handoffs and memory
+# write_stage_handoffs: true
+# compound_learning_after_material_decision: ask
+# product_memory_search_before_work: true
