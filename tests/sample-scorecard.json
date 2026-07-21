@@ -1,0 +1,45 @@
+{
+  "weights": {
+    "need": 0.25,
+    "market": 0.15,
+    "product": 0.15,
+    "business": 0.15,
+    "cents": 0.15,
+    "defensibility": 0.1,
+    "execution": 0.05
+  },
+  "categories": {
+    "need": [
+      {"name": "severity", "score": 8, "confidence": 0.6},
+      {"name": "frequency", "score": 7, "confidence": 0.7},
+      {"name": "existing-spend", "score": 6, "confidence": 0.5}
+    ],
+    "market": [
+      {"name": "reachable-segment", "score": 7, "confidence": 0.5},
+      {"name": "timing", "score": 8, "confidence": 0.6}
+    ],
+    "product": [
+      {"name": "outcome-clarity", "score": 8, "confidence": 0.7},
+      {"name": "time-to-value", "score": 6, "confidence": 0.4}
+    ],
+    "business": [
+      {"name": "willingness-to-pay", "score": 6, "confidence": 0.3},
+      {"name": "margin-potential", "score": 8, "confidence": 0.5}
+    ],
+    "cents": [
+      {"name": "control", "score": 5, "confidence": 0.7},
+      {"name": "entry", "score": 6, "confidence": 0.5},
+      {"name": "need", "score": 7, "confidence": 0.6},
+      {"name": "time", "score": 8, "confidence": 0.5},
+      {"name": "scale", "score": 8, "confidence": 0.5}
+    ],
+    "defensibility": [
+      {"name": "workflow-depth", "score": 5, "confidence": 0.4},
+      {"name": "data-flywheel", "score": 4, "confidence": 0.2}
+    ],
+    "execution": [
+      {"name": "founder-fit", "score": 8, "confidence": 0.8},
+      {"name": "technical-feasibility", "score": 7, "confidence": 0.6}
+    ]
+  }
+}
